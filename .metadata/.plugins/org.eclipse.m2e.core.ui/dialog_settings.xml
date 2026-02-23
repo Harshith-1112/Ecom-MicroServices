@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectImportWizardPage">
+		<list key="rootDirectory">
+			<item value="C:\Users\harsh\JFS44_JavaPrograms\Micro Service\08-favourite-service"/>
+			<item value="C:\Users\harsh\JFS44_JavaPrograms\Micro Service\07-shipping-service"/>
+			<item value="C:\Users\harsh\JFS44_JavaPrograms\Micro Service\06-payment-service"/>
+			<item value="C:\Users\harsh\JFS44_JavaPrograms\Micro Service\05-order-service"/>
+			<item value="C:\Users\harsh\JFS44_JavaPrograms\Micro Service\04-eureka-server"/>
+			<item value="C:\Users\harsh\JFS44_JavaPrograms\Micro Service\03-cart-service"/>
+			<item value="C:\Users\harsh\JFS44_JavaPrograms\Micro Service\02-product-service"/>
+			<item value="C:\Users\harsh\JFS44_JavaPrograms\Micro Service\01-user-service"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+</section>
